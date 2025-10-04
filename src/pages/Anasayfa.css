@@ -1,0 +1,34 @@
+.anasayfa .slider-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.product-categories {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.category-item img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.category-item:hover img {
+  transform: scale(1.05);
+}
+
+.category-item h3 {
+  margin-top: 1rem;
+  color: #5a3e36;
+}
+
+.category-item a {
+  text-decoration: none;
+}

@@ -1,0 +1,31 @@
+.sertifikalar-container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.sertifikalar-container h2 {
+  margin-bottom: 2rem;
+  color: #5a3e36;
+}
+
+.sertifika-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.sertifika-card {
+  width: 300px;
+}
+
+.sertifika-card img {
+  width: 100%;
+  border: 1px solid #eee;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.sertifika-card h3 {
+  margin-top: 1rem;
+  color: #333;
+}

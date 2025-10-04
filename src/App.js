@@ -1,24 +1,29 @@
-import logo from './logo.svg';
+import React from 'react';
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import Header from './components/Header';
+import Footer from './components/Footer';
+import Anasayfa from './pages/Anasayfa';
+import Kurumsal from './pages/Kurumsal';
+import Urunlerimiz from './pages/Urunlerimiz';
+import Sertifikalar from './pages/Sertifikalar';
+import Iletisim from './pages/Iletisim';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <Header />
+      <main>
+        <Routes>
+          <Route path="/" element={<Anasayfa />} />
+          <Route path="/kurumsal" element={<Kurumsal />} />
+          <Route path="/urunlerimiz" element={<Urunlerimiz />} />
+          <Route path="/sertifikalar" element={<Sertifikalar />} />
+          <Route path="/iletisim" element={<Iletisim />} />
+        </Routes>
+      </main>
+      <Footer />
+    </Router>
   );
 }
 
